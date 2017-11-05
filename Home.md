@@ -1,5 +1,3 @@
-Welcome to the springbootbasic wiki!
-
 11/12  
 mvc패턴 , 컨트롤러 개념 
 타임리프 개념 
